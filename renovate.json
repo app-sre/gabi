@@ -1,4 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>app-sre/shared-pipelines//renovate/default.json"]
+  "extends": ["github>app-sre/shared-pipelines//renovate/default.json"],
+  "packageRules": [
+    {
+      "description": "Only shared-pipelines pin PRs automerge on gabi",
+      "excludeDepNames": ["https://github.com/app-sre/shared-pipelines"],
+      "automerge": false
+    }
+  ],
+  "lockFileMaintenance": { "enabled": true, "automerge": false }
 }
