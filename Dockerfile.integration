@@ -1,5 +1,5 @@
 # Build the gabi application and integration tests
-FROM registry.access.redhat.com/ubi9/go-toolset:9.9-1796920965@sha256:bf75869c73cb99363568206518303639d7d333ca2a0300705079a68f17098523 AS builder
+FROM registry.access.redhat.com/ubi9/go-toolset:9.9-1797222830@sha256:b2cdc27bcb2d06113f782b6e59767fd681ac3232ecca937c092c7a277f8a1962 AS builder
 
 ENV GOGC=off
 ENV CGO_ENABLED=0
