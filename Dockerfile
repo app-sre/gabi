@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/go-toolset:9.9-1797422671@sha256:73d40ef321e7988682000288b40c1b1406cd743267ab1653148117ab1a30f1cb AS builder
+FROM registry.access.redhat.com/ubi9/go-toolset:9.9-1797464484@sha256:9d2c552330994b69aa786b2b7f0c74b4eee4eef7fc0cd5e855e367d99df95cf3 AS builder
 ENV GOGC=off
 ENV CGO_ENABLED=0
 ENV GOPROXY=https://proxy.golang.org,direct
